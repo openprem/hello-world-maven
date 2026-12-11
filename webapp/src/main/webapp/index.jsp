@@ -10,7 +10,7 @@
     <br>
     <br>
 
-    <label for="Age"><b>Enter Name</b></label>
+    <label for="Age"><b>Enter Age</b></label>
     <input type="text" placeholder="Enter Age" name="Age" id="Age" required>
     <br>
     <br>
